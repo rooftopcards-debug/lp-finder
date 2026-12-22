@@ -10,7 +10,7 @@
         "Y"
       ],
       "lastAvailable": [],
-      "lastRunAt": "2026-12-20T06:16:31.077Z"
+      "lastRunAt": "2026-12-22T00:32:23.714Z"
     },
     "exact_len-2_letters-numbers_no-hyphens_any-pattern_all-numbers": {
       "seen": [
@@ -47,11 +47,8 @@
         "Y8",
         "YV"
       ],
-      "lastAvailable": [
-        "F2",
-        "QV"
-      ],
-      "lastRunAt": "2026-12-20T06:17:24.581Z"
+      "lastAvailable": [],
+      "lastRunAt": "2026-12-22T00:33:27.329Z"
     },
     "up-to_len-7_numbers_no-hyphens_any-pattern_cool-numbers": {
       "seen": [
@@ -60,7 +57,7 @@
       "lastAvailable": [
         "543210"
       ],
-      "lastRunAt": "2026-12-20T06:17:30.560Z"
+      "lastRunAt": "2026-12-22T00:33:32.737Z"
     },
     "up-to_len-7_letters-numbers_no-hyphens_same-character_all-numbers": {
       "seen": [
@@ -75,7 +72,7 @@
         "BBBBBBB",
         "RRRRRRR"
       ],
-      "lastRunAt": "2026-12-20T06:17:41.082Z"
+      "lastRunAt": "2026-12-22T00:33:42.845Z"
     }
   },
   "notificationVersion": 1
